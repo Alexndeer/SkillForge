@@ -1,4 +1,4 @@
-package skillforge.skillforge.dto;
+package skillforge.dto;
 
 import java.time.OffsetDateTime;
 

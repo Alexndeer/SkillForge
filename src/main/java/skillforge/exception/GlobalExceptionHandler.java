@@ -1,4 +1,4 @@
-package skillforge.skillforge.exception;
+package skillforge.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

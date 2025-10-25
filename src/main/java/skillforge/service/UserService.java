@@ -1,9 +1,9 @@
-package skillforge.skillforge.service;
+package skillforge.service;
 
-import skillforge.skillforge.repository.UserRepository;
-import skillforge.skillforge.dto.CreateUserRequest;
-import skillforge.skillforge.dto.UserResponse;
-import skillforge.skillforge.model.User;
+import skillforge.repository.UserRepository;
+import skillforge.dto.CreateUserRequest;
+import skillforge.dto.UserResponse;
+import skillforge.model.User;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;

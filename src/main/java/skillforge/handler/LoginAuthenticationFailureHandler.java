@@ -1,4 +1,4 @@
-package skillforge.skillforge.handler;
+package skillforge.handler;
 
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

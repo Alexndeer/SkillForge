@@ -1,4 +1,4 @@
-package skillforge.skillforge.controller;
+package skillforge.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.Authentication;
@@ -6,8 +6,8 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
-import skillforge.skillforge.dto.UserResponse;
-import skillforge.skillforge.service.UserService;
+import skillforge.dto.UserResponse;
+import skillforge.service.UserService;
 
 @Controller
 @RequestMapping("")

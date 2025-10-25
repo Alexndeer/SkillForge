@@ -1,8 +1,8 @@
-package skillforge.skillforge.controller;
+package skillforge.controller;
 
 import org.springframework.web.bind.annotation.*;
-import skillforge.skillforge.dto.CreateUserRequest;
-import skillforge.skillforge.service.UserService;
+import skillforge.dto.CreateUserRequest;
+import skillforge.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

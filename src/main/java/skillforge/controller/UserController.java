@@ -1,8 +1,8 @@
-package skillforge.skillforge.controller;
+package skillforge.controller;
 
-import skillforge.skillforge.dto.CreateUserRequest;
-import skillforge.skillforge.dto.UserResponse;
-import skillforge.skillforge.service.UserService;
+import skillforge.dto.CreateUserRequest;
+import skillforge.dto.UserResponse;
+import skillforge.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

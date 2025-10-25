@@ -1,12 +1,12 @@
-package skillforge.skillforge.service;
+package skillforge.service;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
-import skillforge.skillforge.repository.UserRepository;
-import skillforge.skillforge.security.SecurityUser;
+import skillforge.repository.UserRepository;
+import skillforge.security.SecurityUser;
 
 @Service
 @RequiredArgsConstructor

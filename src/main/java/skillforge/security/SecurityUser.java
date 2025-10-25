@@ -1,10 +1,10 @@
-package skillforge.skillforge.security;
+package skillforge.security;
 
 import lombok.AllArgsConstructor;
 import org.springframework.security.core.CredentialsContainer;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
-import skillforge.skillforge.model.User;
+import skillforge.model.User;
 
 import java.util.Collection;
 import java.util.List;
